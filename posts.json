@@ -1,5 +1,20 @@
 [
  {
+  "id": "550ff6ec7caf",
+  "title": "AI Is Taking Jobs. I Found 19 It Created.",
+  "subtitle": "A closer look at 19 AI jobs, the skills they need, and the catch nobody mentions.",
+  "url": "https://medium.com/@TusharKanjariya/ai-is-taking-jobs-i-found-19-it-created-550ff6ec7caf",
+  "date": "2026-11-30",
+  "tags": [
+   "programming",
+   "future-of-work",
+   "careers",
+   "artificial-intelligence",
+   "technology"
+  ],
+  "image": "https://cdn-images-1.medium.com/max/400/1*4vSvClL8dIHFgdBMEBKzhg.jpeg"
+ },
+ {
   "id": "afce83898f6c",
   "title": "One Command Gave My localhost Real HTTPS",
   "subtitle": "The tiny tool that makes local HTTPS surprisingly simple.",
