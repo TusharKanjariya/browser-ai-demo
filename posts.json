@@ -1,5 +1,20 @@
 [
  {
+  "id": "de0d1f6f0029",
+  "title": "Are You Trusting AI Skills Just Because of GitHub Stars?",
+  "subtitle": "A popular skill isn’t necessarily a safe one. Here’s what to check before installing.",
+  "url": "https://medium.com/@TusharKanjariya/are-you-trusting-ai-skills-just-because-of-github-stars-de0d1f6f0029",
+  "date": "2026-12-04",
+  "tags": [
+   "cybersecurity",
+   "ai",
+   "claude",
+   "artificial-intelligence",
+   "programming"
+  ],
+  "image": "https://cdn-images-1.medium.com/max/400/1*oK59Pu0SY5TeOZuzF2be2Q.jpeg"
+ },
+ {
   "id": "0da4fdcc9020",
   "title": "I Stopped Typing Full SSH Commands",
   "subtitle": "One config file. No more typing IP addresses, usernames, or key paths.",
