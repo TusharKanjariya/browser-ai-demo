@@ -1,5 +1,20 @@
 [
  {
+  "id": "0da4fdcc9020",
+  "title": "I Stopped Typing Full SSH Commands",
+  "subtitle": "One config file. No more typing IP addresses, usernames, or key paths.",
+  "url": "https://medium.com/@TusharKanjariya/i-stopped-typing-full-ssh-commands-0da4fdcc9020",
+  "date": "2026-12-03",
+  "tags": [
+   "devops",
+   "programming",
+   "software-development",
+   "linux",
+   "coding"
+  ],
+  "image": "https://cdn-images-1.medium.com/max/400/1*hM3fwvHanmh4Fe8sZ-3eIQ.jpeg"
+ },
+ {
   "id": "4cb160eb7117",
   "title": "I Tested Ponytail Myself Before Trusting It",
   "subtitle": "200K+ GitHub stars made me curious. So I tested Ponytail myself.",
