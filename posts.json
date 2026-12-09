@@ -1,5 +1,20 @@
 [
  {
+  "id": "f722032a849c",
+  "title": "I Moved My Secrets Out of .env, but My Terminal Kept Them",
+  "subtitle": "My .env was secure. My terminal history wasn’t.",
+  "url": "https://medium.com/@TusharKanjariya/i-moved-my-secrets-out-of-env-but-my-terminal-kept-them-f722032a849c",
+  "date": "2026-12-09",
+  "tags": [
+   "programming",
+   "terminal",
+   "web-development",
+   "software-development",
+   "cybersecurity"
+  ],
+  "image": "https://cdn-images-1.medium.com/max/400/1*iLXTLMB05616CZ0LuC7BoQ.jpeg"
+ },
+ {
   "id": "5d5b6d94dc9a",
   "title": "I Logged Out. The Other Tab Didn’t.",
   "subtitle": "Even your AI agent might miss this multi-tab logout bug.",
