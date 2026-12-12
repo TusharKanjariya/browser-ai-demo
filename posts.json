@@ -1,5 +1,20 @@
 [
  {
+  "id": "75aa1c71f508",
+  "title": "My localhost Had Real HTTPS. My Phone Didn’t Care.",
+  "subtitle": "I thought mkcert solved HTTPS. Then I tested it on my phone.",
+  "url": "https://medium.com/beyond-localhost/my-localhost-had-real-https-my-phone-didnt-care-75aa1c71f508",
+  "date": "2026-12-11",
+  "tags": [
+   "web-security",
+   "software-development",
+   "programming",
+   "mobile",
+   "web-development"
+  ],
+  "image": "https://cdn-images-1.medium.com/max/400/1*8f3hFF1zdnTbVMlAD1dz5A.jpeg"
+ },
+ {
   "id": "f722032a849c",
   "title": "I Moved My Secrets Out of .env, but My Terminal Kept Them",
   "subtitle": "My .env was secure. My terminal history wasn’t.",
