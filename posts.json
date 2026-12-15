@@ -1,5 +1,20 @@
 [
  {
+  "id": "afcc87081052",
+  "title": "I Checked What Websites Can See About Me",
+  "subtitle": "No cookies. No prompts. Just your browser giving everything away.",
+  "url": "https://medium.com/@TusharKanjariya/i-checked-what-websites-can-see-about-me-afcc87081052",
+  "date": "2026-12-14",
+  "tags": [
+   "web-development",
+   "cybersecurity",
+   "technology",
+   "privacy",
+   "javascript"
+  ],
+  "image": "https://cdn-images-1.medium.com/max/400/1*Z2n41fvdtGK-0TWnj-Pg_A.jpeg"
+ },
+ {
   "id": "75aa1c71f508",
   "title": "My localhost Had Real HTTPS. My Phone Didn’t Care.",
   "subtitle": "I thought mkcert solved HTTPS. Then I tested it on my phone.",
