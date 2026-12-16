@@ -1,5 +1,20 @@
 [
  {
+  "id": "e4ff16d9c09d",
+  "title": "I Opened a PR on Myself to See What GitHub Keeps",
+  "subtitle": "I closed the PR and deleted the fork. The code was still one git command away.",
+  "url": "https://medium.com/@TusharKanjariya/i-opened-a-pr-on-myself-to-see-what-github-keeps-e4ff16d9c09d",
+  "date": "2026-12-16",
+  "tags": [
+   "git",
+   "cybersecurity",
+   "software-development",
+   "programming",
+   "github"
+  ],
+  "image": "https://cdn-images-1.medium.com/max/400/1*hTkMnHef7hWjLlmS8awewg.jpeg"
+ },
+ {
   "id": "afcc87081052",
   "title": "I Checked What Websites Can See About Me",
   "subtitle": "No cookies. No prompts. Just your browser giving everything away.",
