@@ -1,5 +1,20 @@
 [
  {
+  "id": "59e2470d0c84",
+  "title": "Browsers Just Took Five More Jobs From JavaScript",
+  "subtitle": "Stop asking AI to write JavaScript for these five things.",
+  "url": "https://medium.com/@TusharKanjariya/browsers-just-took-five-more-jobs-from-javascript-59e2470d0c84",
+  "date": "2026-12-17",
+  "tags": [
+   "frontend",
+   "javascript",
+   "css",
+   "web-development",
+   "frontend-development"
+  ],
+  "image": "https://cdn-images-1.medium.com/max/400/1*YXI9zApniP-FuYs3Zjv2AA.jpeg"
+ },
+ {
   "id": "e4ff16d9c09d",
   "title": "I Opened a PR on Myself to See What GitHub Keeps",
   "subtitle": "I closed the PR and deleted the fork. The code was still one git command away.",
