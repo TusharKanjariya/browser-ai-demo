@@ -1,5 +1,20 @@
 [
  {
+  "id": "19ddbc1dffc3",
+  "title": "I Hosted My Own LLM for Free",
+  "subtitle": "No GPU. No bill. But one surprisingly slow model, plus some real-world use cases for a free server.",
+  "url": "https://medium.com/@TusharKanjariya/i-hosted-my-own-llm-for-free-19ddbc1dffc3",
+  "date": "2026-12-23",
+  "tags": [
+   "large-language-models",
+   "machine-learning",
+   "artificial-intelligence",
+   "programming",
+   "llm"
+  ],
+  "image": "https://cdn-images-1.medium.com/max/400/1*X5j2-eEREibvJXgi_rr4XQ.png"
+ },
+ {
   "id": "b66d9cb27f83",
   "title": "“Port Already in Use” Error? There’s a Reason.",
   "subtitle": "Find out what’s holding your port, stop it, and get back to coding. No reboot required.",
