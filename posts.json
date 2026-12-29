@@ -1,5 +1,20 @@
 [
  {
+  "id": "3e3fd19a0b86",
+  "title": "I Used git stash Wrong for Years",
+  "subtitle": "There’s a better way to switch branches without putting work away.",
+  "url": "https://medium.com/@TusharKanjariya/i-used-git-stash-wrong-for-years-3e3fd19a0b86",
+  "date": "2026-12-29",
+  "tags": [
+   "programming",
+   "coding",
+   "github",
+   "software-development",
+   "git"
+  ],
+  "image": "https://cdn-images-1.medium.com/max/400/1*dMvxnWQBFYRHHAtyacda1Q.jpeg"
+ },
+ {
   "id": "e27989f46a40",
   "title": "I Wrote 170 Posts in 2026. Only 8 Changed How I Work.",
   "subtitle": "Eight developer habits I fixed this year, from Git to .env secrets and more",
