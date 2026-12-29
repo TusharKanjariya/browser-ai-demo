@@ -1,5 +1,20 @@
 [
  {
+  "id": "e27989f46a40",
+  "title": "I Wrote 170 Posts in 2026. Only 8 Changed How I Work.",
+  "subtitle": "Eight developer habits I fixed this year, from Git to .env secrets and more",
+  "url": "https://medium.com/@TusharKanjariya/i-wrote-170-posts-in-2026-only-8-changed-how-i-work-e27989f46a40",
+  "date": "2026-12-28",
+  "tags": [
+   "artificial-intelligence",
+   "web-development",
+   "software-development",
+   "productivity",
+   "programming"
+  ],
+  "image": "https://cdn-images-1.medium.com/max/400/1*r31S5v8Hy2jPJnqgw0GUgQ.jpeg"
+ },
+ {
   "id": "19ddbc1dffc3",
   "title": "I Hosted My Own LLM for Free",
   "subtitle": "No GPU. No bill. But one surprisingly slow model, plus some real-world use cases for a free server.",
