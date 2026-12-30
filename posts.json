@@ -1,5 +1,20 @@
 [
  {
+  "id": "d89a7d39f439",
+  "title": "I Got CSS random() Wrong on the First Try",
+  "subtitle": "I tested CSS random() and found the mistake hiding in my code.",
+  "url": "https://medium.com/@TusharKanjariya/i-got-css-random-wrong-on-the-first-try-d89a7d39f439",
+  "date": "2026-12-30",
+  "tags": [
+   "front-end-development",
+   "css",
+   "web-development",
+   "javascript",
+   "programming"
+  ],
+  "image": "https://cdn-images-1.medium.com/max/400/1*CvAyD00ZF_47pWllULTYkw.jpeg"
+ },
+ {
   "id": "3e3fd19a0b86",
   "title": "I Used git stash Wrong for Years",
   "subtitle": "There’s a better way to switch branches without putting work away.",
