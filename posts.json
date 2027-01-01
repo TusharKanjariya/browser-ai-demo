@@ -1,5 +1,20 @@
 [
  {
+  "id": "ee5c4f588a3a",
+  "title": "Same AI Model. Different Harness. Triple the Score.",
+  "subtitle": "An AI model is only as good as the harness around it.",
+  "url": "https://medium.com/@TusharKanjariya/same-ai-model-different-harness-triple-the-score-ee5c4f588a3a",
+  "date": "2027-01-01",
+  "tags": [
+   "ai-agent",
+   "software-development",
+   "artificial-intelligence",
+   "programming",
+   "claude-code"
+  ],
+  "image": "https://cdn-images-1.medium.com/max/400/1*oXBqKA46PkN9JXDOLNx2MQ.jpeg"
+ },
+ {
   "id": "d89a7d39f439",
   "title": "I Got CSS random() Wrong on the First Try",
   "subtitle": "I tested CSS random() and found the mistake hiding in my code.",
